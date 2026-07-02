@@ -1,0 +1,119 @@
+<div class="startbar-menu">
+  <div class="startbar-collapse" id="startbarCollapse" data-simplebar>
+    <div class="d-flex align-items-start flex-column w-100">
+      <ul class="navbar-nav mb-auto w-100">
+        <li class="menu-label">
+          <small class="label-border">
+            <div class="border_left hidden-xs"></div>
+            <div class="border_right"></div>
+          </small>
+          <span>Operation</span>
+        </li>
+        <li class="nav-item" routerLinkActive="active">
+          <a class="nav-link" [routerLink]="['/system/dashboard']">
+            <i class="iconoir-rss-feed menu-icon"></i>
+            <span>Dashboard</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" [routerLink]="['/system/newsfeed']">
+            <i class="iconoir-rss-feed menu-icon"></i>
+            <span>Newsfeed</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" [routerLink]="['/system/knowledge-base']">
+            <i class="iconoir-submit-document menu-icon"></i>
+            <span>Knowledge Base</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" [routerLink]="['/system/hr-document']">
+            <i class="iconoir-notes menu-icon"></i>
+            <span>HR Documents</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" [routerLink]="['/system/archiver']">
+            <i class="iconoir-archive menu-icon"></i>
+            <span>Archiver</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" [routerLink]="['/system/fleet-management']">
+            <i class="iconoir-truck menu-icon"></i>
+            <span>Fleet Management</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" [routerLink]="['/system/settings']">
+            <i class="iconoir-settings menu-icon"></i>
+            <span>Settings</span>
+          </a>
+        </li>
+        <li class="nav-item" routerLinkActive="active">
+          <a class="nav-link" href="#sidebarFleet" data-bs-toggle="collapse" role="button" aria-expanded="false" aria-controls="sidebarFleet">
+            <i class="iconoir-truck menu-icon"></i>
+            <span>Fleet Management</span>
+          </a>
+          <div class="collapse " id="sidebarFleet">
+            <ul class="nav flex-column">
+              <li class="nav-item">
+                <a class="nav-link" [routerLink]="['/system/fleet-management/vehicle']">Vehicles</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" [routerLink]="['/system/fleet-management/vehicle-part']">Vehicle Parts</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" [routerLink]="['/system/fleet-management/maintenance-schedule']">Maintenance Schedule</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" [routerLink]="['/system/fleet-management/fuel-abuse-detection']">Fuel Abuse Detection</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" [routerLink]="['/system/fleet-management/fuel-usage-summary']">Fuel Usage Summary</a>
+              </li>              
+            </ul>
+          </div>
+        </li>
+        <li class="menu-label">
+          <small class="label-border">
+            <div class="border_left hidden-xs"></div>
+            <div class="border_right"></div>
+          </small>
+          <span>System Settings</span>
+        </li>
+        <li class="nav-item" routerLinkActive="active">
+          <a class="nav-link" [routerLink]="['/system/resource-types']">
+            <i class="iconoir-database menu-icon"></i>
+            <span>Resource Types</span>
+          </a>
+        </li>
+        <li class="nav-item" routerLinkActive="active">
+          <a class="nav-link" [routerLink]="['/system/actions']">
+            <i class="iconoir-precision-tool menu-icon"></i>
+            <span>Actions</span>
+          </a>
+        </li>
+        <li class="nav-item" routerLinkActive="active">
+          <a class="nav-link" [routerLink]="['/system/groups']">
+            <i class="iconoir-shield-alt menu-icon"></i>
+            <span>Groups</span>
+          </a>
+        </li>
+        <li class="nav-item" routerLinkActive="active">
+          <a class="nav-link" [routerLink]="['/system/users']">
+            <i class="iconoir-user-square menu-icon"></i>
+            <span>Users</span>
+          </a>
+        </li>
+        <li class="nav-item" routerLinkActive="active">
+          <a class="nav-link" [routerLink]="['/system/settings']">
+            <i class="iconoir-orthogonal-view menu-icon"></i>
+            <span>Resources</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>

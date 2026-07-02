@@ -1,0 +1,9 @@
+@if (actions?.length) {
+  <div class="flex flex-wrap gap-2 p-2">
+    @for (action of actions; track action.id) {
+      <p-chip [label]="action.name" />
+    }
+  </div>
+} @else {
+  <div class="p-2"><p-message size="small" severity="secondary">No actions found</p-message></div>
+}

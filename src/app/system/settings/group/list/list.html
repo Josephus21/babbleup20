@@ -1,0 +1,24 @@
+<p-table [value]="groups" [paginator]="true" [rows]="10" [rowsPerPageOptions]="[10,20,50]" [loading]="loading" dataKey="groupPk">
+  <ng-template #header>
+    <tr>
+      <th>Group</th>
+    </tr>
+  </ng-template>
+  <ng-template #body let-group>
+    <tr [pSelectableRow]="group">
+      <td>{{group.name}}</td>
+    </tr>
+  </ng-template>
+  <ng-template #emptymessage>
+    <tr>
+      <td colspan="1">No groups found.</td>
+    </tr>
+  </ng-template>
+  <ng-template #footer>
+    <tr>
+      <td colspan="1" [className]="'text-end'">
+        In total there are {{ groups ? groups.length : 0 }} groups.
+      </td>
+    </tr>
+  </ng-template>
+</p-table>

@@ -1,0 +1,114 @@
+@import '../node_modules/primeflex/primeflex.css';
+@import '../node_modules/primeflex/themes/primeone-light.css';
+@import "primeicons/primeicons.css";
+
+.invalid-feedback{
+  display: block;
+}
+
+.bg-login{
+  background-image: url("/img/bg.png");
+  background-size: cover;
+  background-position: center;
+}
+
+body{
+  font-family: "IBM Plex Sans", sans-serif;
+  background-color: #F8F8FA;
+}
+
+.startbar{
+  box-shadow: none !important;
+  -webkit-box-shadow: none !important;
+}
+
+.startbar .startbar-menu .navbar-nav .menu-label{
+  color: #123F91 !important;
+}
+
+.footer,
+.footer .card-body{
+  background-color: #F8F8FA;
+}
+
+.footer .card-body{
+  box-shadow: none !important;
+  -webkit-box-shadow: none !important;
+}
+
+.p-datepicker, .p-inputnumber, .p-selectbutton, .p-password, .p-inputtext{
+  width: 100%;
+}
+
+.p-select{
+  font-size: 1rem;
+}
+
+.p-panel,
+.p-panel-header{
+  border-color: #F8F8FA !important;
+}
+
+.p-panel-header{
+  padding-bottom: 10px !important;
+  padding-top: 10px !important;
+}
+
+.p-panel-header p{
+  margin-bottom: 0px !important;
+}
+
+.p-panel-content{
+  padding: 0px !important;
+}
+
+.p-datatable-thead > tr > th{
+  background-color: #fff !important;
+  border-color: #F8F8FA !important;
+}
+
+.p-datatable-tbody > tr > td{
+  border-color: #F8F8FA !important;
+}
+
+.p-datatable-tfoot > tr > td{
+  background-color: #fff !important;
+  border-color: #F8F8FA !important;
+}
+
+.startbar .startbar-menu .navbar-nav .nav-item .nav-link[data-bs-toggle=collapse][aria-expanded=true]::before{
+  border-color: transparent !important;
+  background-color: transparent !important;
+}
+
+.p-chip{
+  padding-top: 5px !important;
+  padding-bottom: 5px !important;
+}
+
+.policy-set-create .p-message-secondary {
+  background-color: #F8FAFC !important;
+}
+
+.startbar{
+  z-index: 999 !important;
+}
+
+.startbar .startbar-menu .navbar-nav .nav-item .nav-link.active::before, .startbar .startbar-menu .navbar-nav .nav-item .nav-link:hover::before{
+  border-color: transparent !important;
+  background-color: transparent !important;
+}
+
+.startbar .startbar-menu .navbar-nav .nav-item .nav-link[data-bs-toggle=collapse][aria-expanded=true]{
+  background-color: #123F91 !important;
+}
+
+.startbar .startbar-menu .navbar-nav .nav-item .nav-link[data-bs-toggle=collapse][aria-expanded=true] i, .startbar .startbar-menu .navbar-nav .nav-item .nav-link[data-bs-toggle=collapse][aria-expanded=true] span,
+.startbar .startbar-menu .navbar-nav .nav-item .nav-link[data-bs-toggle=collapse][aria-expanded=true]:after{
+  color: #fff !important;
+}
+
+.startbar .startbar-menu .navbar-nav .nav-item .nav-link:hover{
+  color: #123F91 !important;
+}
+  

@@ -1,0 +1,7 @@
+@if (resourceTypes?.length) {
+  <div class="flex flex-wrap gap-2 p-2">
+    @for (resourceType of resourceTypes; track resourceType.id) {
+      <p-chip [label]="resourceType.name" />
+    }
+  </div>
+}

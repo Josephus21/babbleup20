@@ -1,0 +1,30 @@
+<div class="topbar d-print-none">
+  <div class="container-xxl">
+    <app-header />
+  </div>
+</div>
+<div class="startbar d-print-none">
+  <div class="brand">
+    <a [routerLink]="['/system/dashboard']" class="logo">
+      <span>
+        <img src="img/logo-sm.png" alt="logo-small" class="logo-sm">
+      </span>
+      <span class="logo-light">
+        <img src="img/logo-light.png" alt="logo-large" class="logo-lg logo-light">
+      </span>
+      <span class="logo-dark">
+        <img src="img/logo-light.png" alt="logo-large" class="logo-lg logo-dark">
+      </span>
+    </a>
+  </div>
+  <app-sidebar />
+</div>
+<div class="startbar-overlay d-print-none" (click)="toggleSidebarSize()"></div>
+<div class="page-wrapper">
+  <div class="page-content">
+    <div class="container-xxl">
+      <div class="mt-4"><router-outlet></router-outlet></div>
+    </div>
+    <app-footer />
+  </div>
+</div>

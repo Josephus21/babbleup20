@@ -1,0 +1,9 @@
+<br />
+<form [formGroup]="actionForm" (ngSubmit)="onSubmit()">
+  <div class="formgroup-inline">
+    <div class="field">
+      <input id="name" pInputText formControlName="name" type="text" class="w-full" placeholder="Name">
+    </div>
+    <button pButton [label]="'Save'" [severity]="'success'" [loading]="loading" icon="pi pi-save"></button>
+  </div>
+</form>

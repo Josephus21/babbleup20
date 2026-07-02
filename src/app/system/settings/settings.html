@@ -1,0 +1,74 @@
+<p>Here, you have access to manage and configure the system settings.</p>
+<br />
+@if(!policySet){
+  <div class="flex items-center gap-3 surface-50 p-2 policy-set-create">
+    <p-message severity="secondary">You need to create a policy set first.</p-message>
+    <span class="ml-auto"></span>
+    <p-button size="small" label="Create Policy Set" (onClick)="visibleAddPolicySet = true" [outlined]="'true'"></p-button>
+  </div>
+  <br />
+}
+<p-panel>
+  <ng-template #header>
+    <div class="items-center gap-2">
+      <h6 class="font-bold">Resource Types</h6>
+      <p>Here you can add, edit, or remove different resource types.</p>
+    </div>
+  </ng-template>
+  <ng-template #icons>
+    <p-button [label]="'Add Resource Type'" [severity]="'secondary'" (onClick)="visibleAddResourceType = true" [size]="'small'" [outlined]="true" />
+  </ng-template>
+  <settings-resourcetype-list></settings-resourcetype-list>
+</p-panel>
+<br />
+<p-panel>
+  <ng-template #header>
+    <div class="items-center gap-2">
+      <h6 class="font-bold">Actions</h6>
+      <p>Here you can add, edit, or remove different actions.</p>
+    </div>
+  </ng-template>
+  <ng-template #icons>
+    <p-button [label]="'Add Action'" [severity]="'secondary'" (onClick)="visibleAddAction = true" [size]="'small'" [outlined]="true" />
+  </ng-template>
+  <settings-action-list></settings-action-list>
+</p-panel>
+<br />
+<p-panel>
+  <ng-template #header>
+    <div class="items-center gap-2">
+      <h6 class="font-bold">Groups</h6>
+      <p>Here you can add, edit, or remove different groups.</p>
+    </div>
+  </ng-template>
+  <ng-template #icons>
+    <p-button [label]="'Add Group'" [severity]="'secondary'" (onClick)="visibleAddGroup = true" [size]="'small'" [outlined]="true" />
+  </ng-template>
+  <settings-group-list></settings-group-list>
+</p-panel>
+<br />
+
+
+<p-dialog header="Add Resource Type" [(visible)]="visibleAddResourceType" [style]="{ width: '20%' }" [modal]="true">
+  <settings-resourcetype-add />
+</p-dialog>
+
+<p-dialog header="Add Action" [(visible)]="visibleAddAction" [style]="{ width: '20%' }" [modal]="true">
+  <settings-action-add />
+</p-dialog>
+
+<p-dialog header="Add Policy Set" [(visible)]="visibleAddPolicySet" [style]="{ width: '40%' }" [modal]="true">
+  <p>Would you like us to proceed with creating the default policy set for you?</p>
+  <span class="ml-auto"></span>
+  <div class="flex justify-content-end">
+    <p-button size="small" label="Yes, Create" [severity]="'success'" (onClick)="createDefaultPolicySet()" class="mr-1" icon="pi pi-check" [loading]="loadingStoreDefaultPolicySet"></p-button>
+    <p-button size="small" label="No, Cancel" [severity]="'danger'" (onClick)="visibleAddPolicySet = false" icon="pi pi-times" [loading]="loadingStoreDefaultPolicySet"></p-button>
+  </div>
+</p-dialog>
+
+<p-dialog header="Add Group" [(visible)]="visibleAddGroup" [style]="{ width: '20%' }" [modal]="true">
+  <settings-group-add />
+</p-dialog>
+
+
+<p-toast position="top-center"></p-toast>
